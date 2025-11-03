@@ -1,0 +1,82 @@
+{
+  "create": {
+    "title": "The Walking Dead",
+    "overview": "Policial acorda de um coma em um mundo pós-apocalíptico tomado por zumbis e busca sua família.",
+    "company": "AMC",
+    "release_year": 2010,
+    "featured": false,
+    "cover": "/images/twd.png"
+  },
+  "resident_evil": {
+    "title": "Resident Evil",
+    "overview": "Alice luta para sobreviver após um vírus escapar da Umbrella Corporation e transformar humanos em zumbis.",
+    "company": "Screen Gems",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "/images/resident_evil.png"
+  },
+  "world_war_z": {
+    "title": "World War Z",
+    "overview": "Um ex-investigador da ONU tenta encontrar a origem de uma pandemia global de zumbis.",
+    "company": "Paramount Pictures",
+    "release_year": 2013,
+    "featured": false,
+    "cover": "/images/world_war_z.png"
+  },
+  "28_days_later": {
+    "title": "Extermínio (28 Days Later)",
+    "overview": "Após acordar em um hospital vazio, um homem descobre que um vírus transformou quase toda a humanidade.",
+    "company": "Fox Searchlight Pictures",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "/images/28_days_later.png"
+  },
+  "zombieland": {
+    "title": "Zumbilândia (Zombieland)",
+    "overview": "Um grupo de sobreviventes tenta viver normalmente em meio a um apocalipse zumbi com muito humor e caos.",
+    "company": "Columbia Pictures",
+    "release_year": 2009,
+    "featured": false,
+    "cover": "/images/zombieland.png"
+  },
+  "train_to_busan": {
+    "title": "Train to Busan",
+    "overview": "Um surto zumbi toma conta da Coreia durante uma viagem de trem para Busan.",
+    "company": "Next Entertainment World",
+    "release_year": 2016,
+    "featured": false,
+    "cover": "/images/train_to_busan.png"
+  },
+  "dawn_of_the_dead": {
+    "title": "Madrugada dos Mortos (Dawn of the Dead)",
+    "overview": "Sobreviventes de uma praga zumbi se abrigam dentro de um shopping center.",
+    "company": "Universal Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "/images/dawn_of_the_dead.png"
+  },
+  "army_of_the_dead": {
+    "title": "Army of the Dead",
+    "overview": "Mercenários entram em zona de quarentena em Las Vegas infestada por zumbis inteligentes para realizar um assalto.",
+    "company": "Netflix",
+    "release_year": 2021,
+    "featured": false,
+    "cover": "/images/army_of_the_dead.png"
+  },
+  "rec": {
+    "title": "REC",
+    "overview": "Repórter e bombeiros ficam presos em prédio isolado após surto de infecção desconhecida.",
+    "company": "Filmax",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/rec.png"
+  },
+  "planet_terror": {
+    "title": "Planeta Terror (Planet Terror)",
+    "overview": "Uma praga biológica transforma pessoas em mortos-vivos enquanto um grupo tenta escapar do caos.",
+    "company": "Dimension Films",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/planet_terror.png"
+  }
+}
