@@ -1,8 +1,8 @@
 import { expect } from '@playwright/test';
 
 // Page Object da LandingPage: encapsula ações de UI e validações do fluxo de leads.
-// Observação: o arquivo se chama "LendingPage.js" mas a classe exportada é "LandingPage". Considere padronizar para evitar confusão.
-export class LandingPage {
+// Observação: o arquivo se chama "Leads.js" mas a classe exportada é "Leads". Considere padronizar para evitar confusão.
+export class Leads {
     constructor(page) {
         this.page = page;
     }
